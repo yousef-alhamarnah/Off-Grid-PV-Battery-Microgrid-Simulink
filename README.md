@@ -25,8 +25,8 @@ This project presents the design, control, and simulation of a standalone **10 k
 ## 👥 Project Team
 - **Eng. Yousef Al-Hamarnah** "TEAM LEADER"
 - **Eng. Ahmed Al-Athamna**
-- **Eng. Bilal Al-Batta**
 - **Eng. Ahmed Al-Batta**
+- **Eng. Bilal Al-Batta**
 
 **Supervisor:** Dr. Hatem Al-Aydi  
 **Institution:** Islamic University of Gaza - Electrical Engineering Department
